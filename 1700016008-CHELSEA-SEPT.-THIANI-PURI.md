@@ -38,7 +38,8 @@ Berdasarkan format data json yang ada, kita perlu untuk mengkonversi sehingga me
 4. Jika terdapat region yang sama dalam C maka jumlahkan unit.	
 
 ## Membuat Visualisasi Informasi Wilayah Berbasis Web
-Hal yang dilakukan pertama kali yaitu mengeclone dari resource yang mempunyai sumber data di folder C:\xampp\htdocs. Pada gitbash ketikkan git clone https://github.com/whoisarvian/maplinker.github.io (sebagai sumber data)
+Hal yang dilakukan pertama kali yaitu mengeclone dari resource yang mempunyai sumber data di folder C:\xampp\htdocs. 
+Pada jendela gitbash ketikkan git clone https://github.com/whoisarvian/maplinker.github.io
 ![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/clone.PNG)
 
 Selanjutnya, jalan kan server Apache dan Mysql pada aplikasi XAMPP
