@@ -54,9 +54,9 @@ Kemudian edit file data.json pada folder htdocs\maplinker.github.io\assets\ID\da
 Seteleh selesai mengedit lalu disimpan, kemudian buka melalui http://localhost/maplinker.github.io/ untuk melihat data yang telah di edit lalu akan muncul data di kanan map sesuai Provinsi mana yang di klik.
 ![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/hasil.png)
 
-Bila sudah berhasil kemudian klik pada Provinsi yang dipilih lalu akan muncul data seperti dibawah ini.
-![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/data1.PNG)
-![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/data2.PNG)
+Bila sudah berhasil kemudian klik pada Provinsi yang dipilih lalu akan muncul data seperti dibawah ini.<p>
+![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/data1.PNG)<p>
+![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/data2.PNG)<p>
 ![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/data3.PNG)
 
 Setelah menyelesaikan data, untuk mengupdate hasil dengan membuka jendela git bash lalu ketikkan perintah git add . lalu commit dengan perintah git commit -m "keterangan", lalu perintah git push origin master.
