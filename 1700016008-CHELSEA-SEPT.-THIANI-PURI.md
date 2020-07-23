@@ -42,7 +42,7 @@ Hal yang dilakukan pertama kali yaitu mengeclone dari resource yang mempunyai su
 Pada jendela gitbash ketikkan git clone https://github.com/whoisarvian/maplinker.github.io
 ![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/clone.PNG)
 
-Selanjutnya, jalan kan server Apache dan Mysql pada aplikasi XAMPP
+Selanjutnya, menjalankan server Apache dan Mysql pada aplikasi XAMPP
 ![](https://github.com/chelseastp/UAS-Visualisasi-Informasi/blob/master/img/server.PNG)
 
 Sebelum mengedit file di data.json, git pull terlebih dahulu untuk memastikan ada update data terbaru atau tidak.
